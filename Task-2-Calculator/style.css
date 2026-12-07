@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #080808;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 370px;
+    padding: 25px;
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 22px;
+    box-shadow: 0 15px 50px rgba(229, 9, 20, 0.12);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.header h2 {
+    color: white;
+    font-size: 22px;
+}
+
+.header span {
+    color: #e50914;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.display {
+    background: #080808;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 22px;
+    text-align: right;
+    min-width: 0;
+}
+
+#previous {
+    min-height: 22px;
+    color: #777;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+#result {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 35px;
+    text-align: right;
+    font-weight: bold;
+    min-width: 0;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 65px;
+    border: none;
+    border-radius: 12px;
+    background: #252525;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #3a3a3a;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+.special {
+    background: #3b1719;
+    color: #ff454e;
+}
+
+.operator {
+    background: #302020;
+    color: #ff454e;
+}
+
+.operator:hover,
+.special:hover {
+    background: #572326;
+}
+
+.equal {
+    background: #e50914;
+    color: white;
+}
+
+.equal:hover {
+    background: #ff2638;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    .buttons {
+        gap: 9px;
+    }
+
+    button {
+        height: 58px;
+    }
+}
